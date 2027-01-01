@@ -24,6 +24,16 @@ I'm an Associate Systems Engineer based in Australia, working mostly with Micros
 - [CompTIA Network+](https://www.credly.com/badges/aadff0e4-3950-4b32-94ff-02950bd25c97/linked_in_profile)
 - [CompTIA A+](https://www.credly.com/badges/c07d00ce-bc9e-4c3e-a8a9-38ff775fabf5/linked_in_profile)
 - ITIL 4 Foundation
+- CompTIA IT Operations Specialist (CIOS)
+- Short courses: TryHackMe Cyber Security 101, Pre Security and Advent of Cyber 2024, Microsoft Introduction to PowerShell, Welcome to ServiceNow micro-certification
+
+## Qualifications
+
+- Certificate III in Information Technology (Networking)
+- Certificate III in Heavy Commercial Vehicle Mechanical Technology
+- Certificate II in Automotive Air Conditioning Technology
+- Certificate IV in Government
+- Certificate III in Work Health and Safety
 
 ## Currently studying
 
