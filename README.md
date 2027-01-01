@@ -20,12 +20,19 @@ I'm an Associate Systems Engineer based in Australia, working mostly with Micros
 
 ## Certifications
 
-- [CompTIA Security+](https://www.credly.com/badges/0c7b64b7-4d56-4231-9883-9f6569d4e5ea/linked_in_profile)
-- [CompTIA Network+](https://www.credly.com/badges/aadff0e4-3950-4b32-94ff-02950bd25c97/linked_in_profile)
-- [CompTIA A+](https://www.credly.com/badges/c07d00ce-bc9e-4c3e-a8a9-38ff775fabf5/linked_in_profile)
-- ITIL 4 Foundation
+- CompTIA Security+
+- CompTIA Network+
+- CompTIA A+
 - CompTIA IT Operations Specialist (CIOS)
-- Short courses: TryHackMe Cyber Security 101, Pre Security and Advent of Cyber 2024, Microsoft Introduction to PowerShell, Welcome to ServiceNow micro-certification
+- ITIL 4 Foundation
+
+## Short courses
+
+- Introduction to PowerShell (Microsoft)
+- Cyber Security 101 (TryHackMe)
+- Pre Security (TryHackMe)
+- Advent of Cyber 2024 (TryHackMe)
+- Welcome to ServiceNow micro-certification (ServiceNow)
 
 ## Qualifications
 
